@@ -3,7 +3,7 @@
         'name' => 'tecnickcom/tc-lib-pdf-font',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '9bbf5f6e0b18d8d7c5b76d7e896fd575499d17a0',
+        'reference' => '14d589f006247068b343089b2e41ac81bea04bfb',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'tecnickcom/tc-lib-pdf-font' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '9bbf5f6e0b18d8d7c5b76d7e896fd575499d17a0',
+            'reference' => '14d589f006247068b343089b2e41ac81bea04bfb',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
