@@ -3,7 +3,7 @@
         'name' => 'csr/csrdelft.nl',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '9c01214bf97f8d6bd3cf435673d90c91776b142b',
+        'reference' => '9bbf5f6e0b18d8d7c5b76d7e896fd575499d17a0',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -76,7 +76,7 @@
         'csr/csrdelft.nl' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '9c01214bf97f8d6bd3cf435673d90c91776b142b',
+            'reference' => '9bbf5f6e0b18d8d7c5b76d7e896fd575499d17a0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

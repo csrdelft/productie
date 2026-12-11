@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * File.php
  *
- * @since     2015-07-28
  * @category  Library
  * @package   File
  * @author    Nicola Asuni <info@tecnick.com>
@@ -25,7 +24,6 @@ use Com\Tecnick\File\Exception as FileException;
  *
  * Local and remote file reads behind host and path allowlists
  *
- * @since     2015-07-28
  * @category  Library
  * @package   File
  * @author    Nicola Asuni <info@tecnick.com>
@@ -569,7 +567,7 @@ class File
             return false;
         }
 
-        if (\preg_match('%^https?://%i', $location) === 1) {
+        if (\preg_match('%^[Hh][Tt][Tt][Pp][Ss]?://%', $location) === 1) {
             return $location;
         }
 
